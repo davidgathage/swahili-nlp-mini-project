@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "archive": "NLP_Mini_Project_Recreated_Model.zip",
+  "bytes": 1038444263,
+  "archive_sha256": "2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9",
+  "model_weights_sha256": "e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296",
+  "all_zip_member_crcs_checked": true,
+  "manifest_and_label_mapping_match": true,
+  "storage_note": "Verified without extracting duplicate model weights."
+}

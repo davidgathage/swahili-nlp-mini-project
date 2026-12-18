@@ -1,6 +1,7 @@
 NLP MINI PROJECT - CODE DATA REPORT AND MEASURED RESULTS
 
-Local reviewed changes. Nothing has been pushed to GitHub or submitted.
+Reviewed source, data, report and recorded results are available on GitHub.
+Nothing has been submitted to the university.
 Group: Aicha Mbongo (134141) and David Irungu (223405).
 
 One full-data epoch of AfroXLMR training completed on a free Colab Tesla T4.
@@ -24,8 +25,8 @@ Training notebook:
 https://colab.research.google.com/drive/1jTF-q0ieLIXvMkr65NAGxGwQ5S5A9Hl5
 
 The Gradio browser interface still needs verification with the actual weights.
-The remote GitHub repository does not yet contain these changes. Complete
-online file distribution and the demonstration before submission.
+The remote GitHub repository contains these reviewed changes. Complete
+model distribution and the demonstration before submission.
 
 Original raw data and data/processed are preserved. The reviewed splits exclude
 both copies of one article with conflicting labels: 19,935 training articles,

@@ -5,7 +5,22 @@
     ".config",
     "sample_data"
   ],
-  "next_step": "User signs into regular Chrome with the Strathmore account; recreate the model and immediately download and verify it locally.",
+  "next_step": "Monitor the recreation run, preserve its model locally, then verify the downloaded model and demonstration.",
+  "github_ready_files_commit": "18318887b684608679e98953138c5e0c17eecf9d",
+  "recreation_run": {
+    "status": "training_in_progress",
+    "observed_date": "2026-12-18",
+    "notebook_url": "https://colab.research.google.com/drive/1mtqahgAO-RpdpgmfQwlX6wwv1WGsUvdT",
+    "data_hashes_verified": true,
+    "train_rows": 19935,
+    "validation_rows": 2216,
+    "test_rows": 7336,
+    "epochs": 1,
+    "model_directory": "models/afroxlmr_recreated_epoch1",
+    "download_archive": "/content/NLP_Mini_Project_Recreated_Model.zip",
+    "local_download_route": "User successfully downloaded the small test file manually",
+    "completed": false
+  },
   "upload_checksum_verified": true,
   "remote_data_audit": "passed_with_documented_correction",
   "observed_device": "Tesla T4",

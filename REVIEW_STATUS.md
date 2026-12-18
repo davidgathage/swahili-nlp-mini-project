@@ -52,9 +52,13 @@ The completed model archive was lost when Colab reset; no local copy of the
 weights was downloaded. The model must be recreated and preserved. The existing
 metrics describe the earlier completed run and must not be assigned to different
 weights without verification. No Google Drive mount was authorised. The Gradio browser interface
-has not been exercised with the actual model. GitHub changes and model hosting
-have not been published. The linked remote repository therefore does not yet
-contain the complete assignment deliverables.
+has not been exercised with the actual model. The ready project files
+were uploaded to GitHub on 18 December 2026 in commit `1831888`, including the
+reviewed data, implementation, concept paper and recorded results. Model hosting
+remains pending. A recreation run has started in the free T4 Colab notebook;
+its measurements and weights will be tracked separately from the earlier run.
+The linked repository therefore contains the ready source and report, while
+the saved model and browser demonstration still require completion.
 
 ## References for the implementation
 

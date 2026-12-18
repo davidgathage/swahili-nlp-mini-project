@@ -45,5 +45,19 @@
     "saved_model_reload_passed": true,
     "empty_input_rejected": true,
     "model_archive_download_pending": true
+  },
+  "recreated_colab_run": {
+    "training_completed": true,
+    "validation_evaluation_completed": true,
+    "test_evaluation_completed": true,
+    "saved_model_reload_passed": true,
+    "browser_demo_checks_passed": true,
+    "validation_accuracy": 0.9165162454873647,
+    "validation_macro_f1": 0.85871793495188,
+    "test_accuracy": 0.928298800436205,
+    "test_macro_f1": 0.8645220987379164,
+    "model_weights_sha256": "e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296",
+    "archive_sha256": "2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9",
+    "model_locally_downloaded": false
   }
 }

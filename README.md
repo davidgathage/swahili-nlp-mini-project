@@ -2,22 +2,24 @@
 
 Group members: Aicha Mbongo (134141) and David Irungu (223405).
 
-The [concept paper](documentation/NLP_Mini_Project_Concept_Paper.pdf) explains the methods, recorded results and limitations. Source code, reviewed data and recorded metrics are included here. The downloadable trained model is pending recreation and preservation; see [model status](models/README.md).
+The [concept paper](documentation/NLP_Mini_Project_Concept_Paper.pdf) explains the methods, recorded results and limitations. Source code, reviewed data and recorded metrics are included here. The recreated model archive is ready in Colab; local download verification and publication are pending; see [model status](models/README.md).
 
-This project fine-tunes AfroXLMR-base to assign Kiswahili news articles to six topics: national (kitaifa), sports (michezo), entertainment (burudani), international (kimataifa), economy (uchumi) and health (afya). A real one-epoch run on the reviewed data completed on a free Colab Tesla T4. The saved model was reloaded, evaluated and checked with two constructed examples. The local Gradio interface is implemented; its browser interaction remains unverified.
+This project fine-tunes AfroXLMR-base to assign Kiswahili news articles to six topics: national (kitaifa), sports (michezo), entertainment (burudani), international (kimataifa), economy (uchumi) and health (afya). A recreated one-epoch run on the reviewed data completed on a free Colab Tesla T4. The saved model was reloaded and evaluated. The Gradio interface was checked in a private Colab preview using football and economy articles and an empty-input test.
 
 ## Measured results
 
 | Split | Articles | Accuracy | Macro-F1 |
 |---|---:|---:|---:|
-| Validation | 2,216 | 91.47% | 0.8537 |
-| Final test | 7,336 | 92.69% | 0.8582 |
+| Validation | 2,216 | 91.65% | 0.8587 |
+| Final test | 7,336 | 92.83% | 0.8645 |
 
-Training used 19,935 articles, one epoch, seed 42, learning rate 2e-5, maximum length 512, batch size 2 and gradient accumulation 8. Test data was not used during training. Health was the weakest test class: F1 0.5489 and recall 0.4612. These measurements describe one run, not an optimal configuration or a cross-validation estimate.
+Training used 19,935 articles, one epoch, seed 42, learning rate 2e-5, maximum length 512, batch size 2 and gradient accumulation 8. Test data was not used during training. Health was the weakest test class: F1 0.5845 and recall 0.4977. These measurements describe one run, not an optimal configuration or a cross-validation estimate.
 
-`results/colab_verified_epoch1.json` preserves the model manifest and measured outputs copied from the visible Colab output. `tools/verify_recorded_results.py` checks the copied metrics against the confusion matrices and local data hashes. The evaluation folders contain metric summaries, per-class CSVs and confusion matrices. The original per-article predictions and model weights were lost with the temporary runtime; they are not in this bundle.
+`results/colab_verified_recreated_epoch1.json` preserves the recreated model's manifest, metrics and constructed examples copied from visible Colab output. Run `python tools/verify_recorded_results.py --run recreated` to check the metric arithmetic and data hashes. Per-class CSVs and confusion matrices are in `results/validation_recreated_epoch1/` and `results/test_recreated_epoch1/`.
 
-The completed model archive was not downloaded successfully before Colab reset. The model must be recreated and preserved locally. The earlier fine-tuned weights had SHA-256 `ea561adede98e91e1a583dc6d7e5b8afdc4651c5700bdb492a9f3be533143e22`; this records their identity, not the availability or identity of a future run.
+The model, tokenizer, manifest, article-level predictions and evaluation results are packaged in `NLP_Mini_Project_Recreated_Model.zip` in Colab. The final archive is 1,038,444,263 bytes with SHA-256 `2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9`. Its evaluated weights have SHA-256 `e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296`. Local download verification and the public model asset remain pending.
+
+An earlier run's weights were lost when its temporary runtime reset. Its recorded results remain in `results/colab_verified_epoch1.json` and the `*_epoch1` folders. They are retained as history and are not the measurements for the recreated weights.
 
 Swahili is spoken by over 100 million people in East Africa, yet most text classification tools are built for English. Newsrooms, aggregators and media monitoring services that publish or track Swahili content still tag much of it by hand. A reliable topic classifier can tag incoming articles, route them to the right desk or feed, and make news archives searchable by subject.
 
@@ -95,14 +97,14 @@ python -m src.baseline
 python -m unittest discover -s tests -p "test_*.py" -v
 
 # Full GPU run. Uses train/validation only; a nonempty output is never overwritten.
-python -m src.train --epochs 1 --output models/afroxlmr_epoch1
+python -m src.train --epochs 1 --output models/afroxlmr_recreated_epoch1
 
 # Inspect validation before committing to one final test evaluation.
-python -m src.evaluate --model models/afroxlmr_epoch1 --split validation --output results/new_validation
-python -m src.evaluate --model models/afroxlmr_epoch1 --split test --output results/new_test
+python -m src.evaluate --model models/afroxlmr_recreated_epoch1 --split validation --output results/new_validation
+python -m src.evaluate --model models/afroxlmr_recreated_epoch1 --split test --output results/new_test
 
 # Local application; does not publish a share link.
-python app.py --model models/afroxlmr_epoch1
+python app.py --model models/afroxlmr_recreated_epoch1
 ```
 
 The fine-tuning notebook (`02`) and evaluation notebook (`03`) call those same
@@ -131,7 +133,7 @@ training log and provenance manifest. See `models/README.md` for distribution.
 
 ## Status
 
-Data auditing, a real one-epoch fine-tuning run, validation and final-test evaluation, saved-model inference checks, a concept paper and a presentation have been prepared. The ready code, reviewed data, concept paper and recorded results were uploaded to this repository on 18 December 2026. A new free-T4 run is recreating the lost model weights. The recreated model still needs to be preserved, evaluated and checked through the Gradio browser interface. A model download link and public app have not been published, so the online deliverables remain incomplete.
+The reviewed code, data, report and recorded results are on GitHub. The recreated model completed training, separate validation and test evaluation, saved-model inference and browser checks. The archive is ready in Colab. Local preservation and public model distribution are pending; the private application preview expires with the Colab session. No university submission has been made.
 
 ## References
 

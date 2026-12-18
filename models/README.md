@@ -1,20 +1,30 @@
-# Saved model artifacts
+# Trained model
 
-A real one-epoch fine-tuned AfroXLMR model was saved and reloaded in Colab.
-Its directory was `models/afroxlmr_epoch1/`. The weights and completed archive
-were lost when the temporary runtime reset, before a local download succeeded.
-The model must be recreated. The preserved metrics describe the earlier run;
-new weights require their own verification and evaluation.
+The current model is `models/afroxlmr_recreated_epoch1`, trained on 18 December 2026.
+It completed one epoch on 19,935 reviewed training articles. Validation macro-F1
+is 0.8587; test macro-F1 is 0.8645. The saved model passed reload and browser checks.
 
-The earlier run's `model.safetensors` SHA-256 (provenance only):
-`ea561adede98e91e1a583dc6d7e5b8afdc4651c5700bdb492a9f3be533143e22`.
+The final archive is ready in the Colab notebook linked in the main README.
+It has not yet been verified on the local computer or attached to a public release.
 
-After training, `python -m src.train` saves weights (`model.safetensors`), model
-configuration, tokenizer files, `training_manifest.json` and `training_log.json`
-in `models/afroxlmr/` by default. This subdirectory is ignored by Git because the
-weights are large. Preserve and distribute these files together, for example
-through an authorised model-hosting link included in the repository README.
+- Archive: `NLP_Mini_Project_Recreated_Model.zip`
+- Size: 1,038,444,263 bytes
+- Archive SHA-256: `2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9`
+- Weights SHA-256: `e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296`
 
-The assignment requires access to the actual saved fine-tuned model; an empty
-folder or the base-model URL does not satisfy that deliverable. Uploading or
-publishing a model is a separate step and has not been performed.
+After downloading, check the archive without extracting duplicate weights:
+
+```bash
+python tools/verify_model_archive.py PATH_TO_ZIP --summary results/colab_verified_recreated_epoch1.json
+```
+
+To run the application, extract the model under the project root and use:
+
+```bash
+python app.py --model models/afroxlmr_recreated_epoch1
+```
+
+The earlier `afroxlmr_epoch1` weights were lost. Their old hash identifies
+the historical run only. Large weights and intermediate checkpoints are excluded
+from Git to keep the source repository small. Base model: Davlan/afro-xlmr-base
+(MIT licence); dataset: Davis David's Swahili News Classification v0.2 (CC BY 4.0).

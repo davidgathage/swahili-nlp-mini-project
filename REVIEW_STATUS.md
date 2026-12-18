@@ -31,7 +31,7 @@ Data is not stemmed or lowercased before the cased transformer.
 - `tests/test_pipeline.py`: regression checks; `tests/smoke_training.py`: an
   offline training/reload/evaluation diagnostic with a tiny **random** encoder.
 
-## Real training and measured results
+## Earlier completed run (historical)
 
 The original Colab session expired without a recoverable final model. A new
 one-epoch run on all 19,935 reviewed training articles completed on a free
@@ -46,19 +46,21 @@ Measured outputs copied from the visible notebook are preserved in
 data hashes were checked locally. A six-page concept paper and twelve-slide
 presentation have been prepared and visually inspected.
 
-## Remaining distribution and interface checks
+## Recreated model and current delivery status
 
-The completed model archive was lost when Colab reset; no local copy of the
-weights was downloaded. The model must be recreated and preserved. The existing
-metrics describe the earlier completed run and must not be assigned to different
-weights without verification. No Google Drive mount was authorised. The Gradio browser interface
-has not been exercised with the actual model. The ready project files
-were uploaded to GitHub on 18 December 2026 in commit `1831888`, including the
-reviewed data, implementation, concept paper and recorded results. Model hosting
-remains pending. A recreation run has started in the free T4 Colab notebook;
-its measurements and weights will be tracked separately from the earlier run.
-The linked repository therefore contains the ready source and report, while
-the saved model and browser demonstration still require completion.
+On 18 December 2026, a fresh one-epoch run completed on the reviewed data.
+Reloaded-model validation accuracy is 91.65% and macro-F1 is 0.8587.
+Final test accuracy is 92.83% and macro-F1 is 0.8645. The test was not used
+for training or checkpoint selection. Football and economy predictions and
+empty-input rejection passed through the actual browser interface in a private
+Colab preview. The report and slides now use the recreated run's measurements.
+
+The ready source, data, report and results have been uploaded to GitHub.
+The model archive is ready in Colab but its local download has not been verified.
+The original completed run remains clearly separate as historical evidence.
+The remaining distribution steps are to preserve and verify the recreated archive
+locally and attach it to the GitHub release. The private application preview is
+temporary and no permanent public deployment has been made.
 
 ## References for the implementation
 

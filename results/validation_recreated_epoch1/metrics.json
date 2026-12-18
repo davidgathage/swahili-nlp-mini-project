@@ -1,0 +1,113 @@
+{
+  "accuracy": 0.9165162454873647,
+  "macro_f1": 0.85871793495188,
+  "per_class": [
+    {
+      "label": "kitaifa",
+      "precision": 0.908133971291866,
+      "recall": 0.9368213228035538,
+      "f1": 0.9222546161321672,
+      "support": 1013
+    },
+    {
+      "label": "michezo",
+      "precision": 0.9476268412438625,
+      "recall": 0.973109243697479,
+      "f1": 0.9601990049751243,
+      "support": 595
+    },
+    {
+      "label": "burudani",
+      "precision": 0.9,
+      "recall": 0.9495412844036697,
+      "f1": 0.9241071428571429,
+      "support": 218
+    },
+    {
+      "label": "kimataifa",
+      "precision": 0.9269662921348315,
+      "recall": 0.8870967741935484,
+      "f1": 0.9065934065934066,
+      "support": 186
+    },
+    {
+      "label": "uchumi",
+      "precision": 0.9555555555555556,
+      "recall": 0.6825396825396826,
+      "f1": 0.7962962962962963,
+      "support": 126
+    },
+    {
+      "label": "afya",
+      "precision": 0.7258064516129032,
+      "recall": 0.5769230769230769,
+      "f1": 0.6428571428571429,
+      "support": 78
+    }
+  ],
+  "confusion_matrix": [
+    [
+      949,
+      23,
+      14,
+      9,
+      3,
+      15
+    ],
+    [
+      12,
+      579,
+      3,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      6,
+      207,
+      2,
+      0,
+      2
+    ],
+    [
+      12,
+      3,
+      6,
+      165,
+      0,
+      0
+    ],
+    [
+      39,
+      0,
+      0,
+      1,
+      86,
+      0
+    ],
+    [
+      32,
+      0,
+      0,
+      1,
+      0,
+      45
+    ]
+  ],
+  "label_order": [
+    "kitaifa",
+    "michezo",
+    "burudani",
+    "kimataifa",
+    "uchumi",
+    "afya"
+  ],
+  "split": "validation",
+  "examples": 2216,
+  "diagnostic_only": false,
+  "model_path": "models/afroxlmr_recreated_epoch1",
+  "evaluated_at_utc": "2026-12-18T13:36:45.522623+00:00",
+  "data_sha256": "f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66",
+  "model_weights_sha256": "e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296"
+}

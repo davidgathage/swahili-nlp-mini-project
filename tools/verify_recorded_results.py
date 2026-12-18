@@ -1,14 +1,19 @@
 """Check results copied from the visible Colab output, then save report assets."""
-import csv,json,hashlib
+import argparse,csv,json,hashlib
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
-run=json.loads((ROOT/'results/colab_verified_epoch1.json').read_text(encoding='utf-8'))
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--run',choices=['historical','recreated'],default='historical')
+args=parser.parse_args()
+suffix='recreated_epoch1' if args.run=='recreated' else 'epoch1'
+run=json.loads((ROOT/f'results/colab_verified_{suffix}.json').read_text(encoding='utf-8'))
 assert not run['manifest']['diagnostic_only']
 assert run['manifest']['epochs_requested']==1
+assert hashlib.sha256((ROOT/'data/processed_reviewed/train.csv').read_bytes()).hexdigest()==run['manifest']['train_sha256']
 for name in ['validation','test']:
     result=run[name];matrix=result['confusion_matrix']
     assert sum(map(sum,matrix))==result['examples']
@@ -24,7 +29,7 @@ for name in ['validation','test']:
     assert abs(sum(f1)/6-result['macro_f1'])<1e-12
     path=ROOT/f'data/processed_reviewed/{name}.csv'
     assert hashlib.sha256(path.read_bytes()).hexdigest()==result['data_sha256']
-    out=ROOT/f'results/{name}_epoch1';out.mkdir(exist_ok=True)
+    out=ROOT/f'results/{name}_{suffix}';out.mkdir(exist_ok=True)
     (out/'metrics.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     with (out/'per_class.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=['label','precision','recall','f1','support']);w.writeheader();w.writerows(result['per_class'])
@@ -41,6 +46,6 @@ assert run['validation']['model_weights_sha256']==run['test']['model_weights_sha
 for example in run['demo']['examples']:
     assert abs(sum(example['probabilities'].values())-1)<1e-6
     assert max(example['probabilities'],key=example['probabilities'].get)==example['label']
-(ROOT/'results/model_training_manifest_epoch1.json').write_text(json.dumps(run['manifest'],indent=2),encoding='utf-8')
-(ROOT/'results/demo_examples_epoch1.json').write_text(json.dumps(run['demo'],indent=2,ensure_ascii=False),encoding='utf-8')
+(ROOT/f'results/model_training_manifest_{suffix}.json').write_text(json.dumps(run['manifest'],indent=2),encoding='utf-8')
+(ROOT/f'results/demo_examples_{suffix}.json').write_text(json.dumps(run['demo'],indent=2,ensure_ascii=False),encoding='utf-8')
 print('Metric transcription, confusion matrices, data hashes and demo outputs verified.')

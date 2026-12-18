@@ -1,0 +1,13 @@
+{
+  "checked_on": "2026-12-18",
+  "model_directory": "models/afroxlmr_recreated_epoch1",
+  "model_weights_sha256": "e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296",
+  "environment": "Private Colab runtime proxy; temporary session",
+  "public_gradio_share_link_created": false,
+  "checks": [
+    {"input": "Constructed football paragraph from demo_examples_recreated_epoch1.json", "observed_topic": "michezo", "displayed_top_probability": "99%", "status": "passed"},
+    {"input": "Constructed economy paragraph from demo_examples_recreated_epoch1.json", "observed_topic": "uchumi", "displayed_top_probability": "69%", "status": "passed"},
+    {"input": "Empty text", "observed_error": "Please enter a nonempty article", "status": "passed"}
+  ],
+  "scope": "Submit-button interaction and visible browser results were checked. The temporary proxy is not a permanent deployed application."
+}

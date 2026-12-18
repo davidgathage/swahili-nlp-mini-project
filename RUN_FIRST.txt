@@ -1,39 +1,39 @@
 NLP MINI PROJECT - CODE DATA REPORT AND MEASURED RESULTS
 
-Reviewed source, data, report and recorded results are available on GitHub.
-Nothing has been submitted to the university.
 Group: Aicha Mbongo (134141) and David Irungu (223405).
+The ready source, data, report and recorded results are uploaded to GitHub.
+Nothing has been submitted to the university.
 
-One full-data epoch of AfroXLMR training completed on a free Colab Tesla T4.
-Validation: 91.47% accuracy; 0.8537 macro-F1 (2,216 articles).
-Final test: 92.69% accuracy; 0.8582 macro-F1 (7,336 articles).
-The saved model was reloaded and two constructed examples were classified.
+CURRENT RECREATED MODEL - 18 DECEMBER 2026
+One full-data epoch completed on a free Colab Tesla T4.
+Validation: 91.65% accuracy; 0.8587 macro-F1 (2,216 articles).
+Final test: 92.83% accuracy; 0.8645 macro-F1 (7,336 articles).
+Saved-model reload and actual browser checks passed for football, economy and
+empty input. The private Colab preview is temporary.
 
-ACTUAL MODEL WEIGHTS ARE NOT IN THIS SOURCE BUNDLE.
-The earlier weights and archive were lost when Colab reset. The recorded
-measurements describe that completed experiment. Recreate and evaluate a new
-model before claiming that it has the same performance.
+ACTUAL MODEL WEIGHTS ARE DISTRIBUTED SEPARATELY FROM THIS SOURCE BUNDLE.
+Archive: NLP_Mini_Project_Recreated_Model.zip
+Archive bytes: 1038444263
+Archive SHA-256: 2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9
+Local download verified: False
+Public model asset published: False
 
-1. Read README.md and REVIEW_STATUS.md.
-2. Recreate the model using the recorded data and training configuration.
-3. Immediately preserve the model, tokenizer, manifest and new evaluations.
-4. Verify the downloaded files. The old model hash records provenance only.
-5. Install requirements.txt in a Python environment.
-6. Run: python app.py --model models/afroxlmr_epoch1
+1. Read README.md and models/README.md for current model availability.
+2. Preserve the final model ZIP before disconnecting the temporary runtime.
+3. Verify it without extracting a second copy:
+   python tools/verify_model_archive.py PATH_TO_ZIP --summary results/colab_verified_recreated_epoch1.json
+4. Install requirements.txt and extract the model under the project root.
+5. Run: python app.py --model models/afroxlmr_recreated_epoch1
 
-Training notebook:
-https://colab.research.google.com/drive/1jTF-q0ieLIXvMkr65NAGxGwQ5S5A9Hl5
+Current training notebook:
+https://colab.research.google.com/drive/1mtqahgAO-RpdpgmfQwlX6wwv1WGsUvdT
 
-The Gradio browser interface still needs verification with the actual weights.
-The remote GitHub repository contains these reviewed changes. Complete
-model distribution and the demonstration before submission.
+The concept paper is in documentation/. Metrics, per-class tables, confusion
+matrices and examples for the recreated model are in results/*recreated_epoch1*.
+Earlier completed-run results are retained separately as history; their model
+weights were lost. Diagnostic smoke outputs are not actual AfroXLMR performance.
 
-Original raw data and data/processed are preserved. The reviewed splits exclude
-both copies of one article with conflicting labels: 19,935 training articles,
-2,216 validation articles and 7,336 test articles.
-
-The concept paper is in documentation/. Measured metric summaries,
-confusion matrices and examples are in results/. Diagnostic smoke outputs are
-clearly separate and must not be presented as AfroXLMR performance.
-
-The virtual environment, .git history and temporary files are excluded.
+The reviewed splits contain 19,935 training, 2,216 validation and 7,336 test
+articles. Original raw data and the original data/processed files are preserved.
+The virtual environment, Git history, model weights and temporary files are
+excluded from this source ZIP to save storage.

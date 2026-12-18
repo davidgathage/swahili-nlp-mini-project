@@ -1,0 +1,113 @@
+{
+  "accuracy": 0.928298800436205,
+  "macro_f1": 0.8645220987379164,
+  "per_class": [
+    {
+      "label": "kitaifa",
+      "precision": 0.9168591224018475,
+      "recall": 0.949193066347878,
+      "f1": 0.9327459618208517,
+      "support": 3346
+    },
+    {
+      "label": "michezo",
+      "precision": 0.9591334318069916,
+      "recall": 0.9759519038076152,
+      "f1": 0.9674695803327539,
+      "support": 1996
+    },
+    {
+      "label": "burudani",
+      "precision": 0.9336158192090396,
+      "recall": 0.9402560455192034,
+      "f1": 0.9369241672572644,
+      "support": 703
+    },
+    {
+      "label": "kimataifa",
+      "precision": 0.9271844660194175,
+      "recall": 0.947107438016529,
+      "f1": 0.9370400654129191,
+      "support": 605
+    },
+    {
+      "label": "uchumi",
+      "precision": 0.9501385041551247,
+      "recall": 0.734475374732334,
+      "f1": 0.8285024154589372,
+      "support": 467
+    },
+    {
+      "label": "afya",
+      "precision": 0.7077922077922078,
+      "recall": 0.4977168949771689,
+      "f1": 0.5844504021447721,
+      "support": 219
+    }
+  ],
+  "confusion_matrix": [
+    [
+      3176,
+      66,
+      19,
+      28,
+      17,
+      40
+    ],
+    [
+      25,
+      1948,
+      19,
+      3,
+      1,
+      0
+    ],
+    [
+      20,
+      13,
+      661,
+      6,
+      0,
+      3
+    ],
+    [
+      22,
+      2,
+      6,
+      573,
+      0,
+      2
+    ],
+    [
+      120,
+      2,
+      1,
+      1,
+      343,
+      0
+    ],
+    [
+      101,
+      0,
+      2,
+      7,
+      0,
+      109
+    ]
+  ],
+  "label_order": [
+    "kitaifa",
+    "michezo",
+    "burudani",
+    "kimataifa",
+    "uchumi",
+    "afya"
+  ],
+  "split": "test",
+  "examples": 7336,
+  "diagnostic_only": false,
+  "model_path": "models/afroxlmr_recreated_epoch1",
+  "evaluated_at_utc": "2026-12-18T13:41:15.527861+00:00",
+  "data_sha256": "d2629ea837ec46b575e9135fe2a12520825a579cc5fce0b72877e6cfe7229128",
+  "model_weights_sha256": "e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296"
+}

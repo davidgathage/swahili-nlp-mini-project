@@ -131,7 +131,7 @@ training log and provenance manifest. See `models/README.md` for distribution.
 
 ## Status
 
-Data auditing, a real one-epoch fine-tuning run, validation and final-test evaluation, saved-model inference checks, a concept paper and a presentation have been prepared. The lost weights must be recreated and preserved. The Gradio interface still needs browser verification with the recreated model. The remote GitHub repository has not been updated, and no model-hosting link or public app has been published. These steps are required before the online link provides all assignment deliverables.
+Data auditing, a real one-epoch fine-tuning run, validation and final-test evaluation, saved-model inference checks, a concept paper and a presentation have been prepared. The ready code, reviewed data, concept paper and recorded results were uploaded to this repository on 18 December 2026. A new free-T4 run is recreating the lost model weights. The recreated model still needs to be preserved, evaluated and checked through the Gradio browser interface. A model download link and public app have not been published, so the online deliverables remain incomplete.
 
 ## References
 

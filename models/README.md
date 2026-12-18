@@ -4,8 +4,9 @@ The current model is `models/afroxlmr_recreated_epoch1`, trained on 18 December 
 It completed one epoch on 19,935 reviewed training articles. Validation macro-F1
 is 0.8587; test macro-F1 is 0.8645. The saved model passed reload and browser checks.
 
-The final archive is ready in the Colab notebook linked in the main README.
-It has not yet been verified on the local computer or attached to a public release.
+The original FP32 archive passed local verification and is available from the
+[published GitHub release](https://github.com/davidgathage/swahili-nlp-mini-project/releases/tag/v1.0-recreated-epoch1).
+GitHub's asset digest matches the verified local backup SHA-256 below.
 
 - Archive: `NLP_Mini_Project_Recreated_Model.zip`
 - Size: 1,038,444,263 bytes

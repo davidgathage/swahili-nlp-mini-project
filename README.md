@@ -2,7 +2,7 @@
 
 Group members: Aicha Mbongo (134141) and David Irungu (223405).
 
-The [concept paper](documentation/NLP_Mini_Project_Concept_Paper.pdf) explains the methods, recorded results and limitations. Source code, reviewed data and recorded metrics are included here. The recreated model archive is ready in Colab; local download verification and publication are pending; see [model status](models/README.md).
+The [concept paper](documentation/NLP_Mini_Project_Concept_Paper.pdf) explains the methods, recorded results and limitations. Source code, reviewed data and recorded metrics are included here. The recreated model archive was verified locally and is available from the [published release](https://github.com/davidgathage/swahili-nlp-mini-project/releases/tag/v1.0-recreated-epoch1); see [model status](models/README.md).
 
 This project fine-tunes AfroXLMR-base to assign Kiswahili news articles to six topics: national (kitaifa), sports (michezo), entertainment (burudani), international (kimataifa), economy (uchumi) and health (afya). A recreated one-epoch run on the reviewed data completed on a free Colab Tesla T4. The saved model was reloaded and evaluated. The Gradio interface was checked in a private Colab preview using football and economy articles and an empty-input test.
 
@@ -17,7 +17,7 @@ Training used 19,935 articles, one epoch, seed 42, learning rate 2e-5, maximum l
 
 `results/colab_verified_recreated_epoch1.json` preserves the recreated model's manifest, metrics and constructed examples copied from visible Colab output. Run `python tools/verify_recorded_results.py --run recreated` to check the metric arithmetic and data hashes. Per-class CSVs and confusion matrices are in `results/validation_recreated_epoch1/` and `results/test_recreated_epoch1/`.
 
-The model, tokenizer, manifest, article-level predictions and evaluation results are packaged in `NLP_Mini_Project_Recreated_Model.zip` in Colab. The final archive is 1,038,444,263 bytes with SHA-256 `2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9`. Its evaluated weights have SHA-256 `e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296`. Local download verification and the public model asset remain pending.
+The model, tokenizer, manifest, article-level predictions and evaluation results are packaged in `NLP_Mini_Project_Recreated_Model.zip` in Colab. The final archive is 1,038,444,263 bytes with SHA-256 `2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9`. Its evaluated weights have SHA-256 `e43f9175fa380c7f17164abc2c41adc27e5d795d1d64674a35db75fe092d3296`. Local verification passed, and the original FP32 model is available from the published release linked above. Its published asset digest matches the verified local backup.
 
 An earlier run's weights were lost when its temporary runtime reset. Its recorded results remain in `results/colab_verified_epoch1.json` and the `*_epoch1` folders. They are retained as history and are not the measurements for the recreated weights.
 
@@ -133,7 +133,7 @@ training log and provenance manifest. See `models/README.md` for distribution.
 
 ## Status
 
-The reviewed code, data, report and recorded results are on GitHub. The recreated model completed training, separate validation and test evaluation, saved-model inference and browser checks. The archive is ready in Colab. Local preservation and public model distribution are pending; the private application preview expires with the Colab session. No university submission has been made.
+The reviewed code, data, report and recorded results are on GitHub. The recreated model completed training, separate validation and test evaluation, saved-model inference and browser checks. The original FP32 archive is preserved locally and published as a GitHub release. The report and PowerPoint are submitted for grading on e-learning. The smaller FP16 archive passed local checks but is not attached to the release. The private application preview expires with the Colab session.
 
 ## References
 

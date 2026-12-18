@@ -1,7 +1,6 @@
 # Local review and next steps
 
-These changes were prepared in a local copy of the repository. They have not
-been committed, pushed, published, or submitted.
+The reviewed source, data, report and results are on GitHub. The original FP32 model is published as a release asset. The report and PowerPoint are submitted for grading on e-learning.
 
 ## Data checks
 
@@ -55,12 +54,7 @@ for training or checkpoint selection. Football and economy predictions and
 empty-input rejection passed through the actual browser interface in a private
 Colab preview. The report and slides now use the recreated run's measurements.
 
-The ready source, data, report and results have been uploaded to GitHub.
-The model archive is ready in Colab but its local download has not been verified.
-The original completed run remains clearly separate as historical evidence.
-The remaining distribution steps are to preserve and verify the recreated archive
-locally and attach it to the GitHub release. The private application preview is
-temporary and no permanent public deployment has been made.
+The original FP32 archive passed local verification and is available from the [published release](https://github.com/davidgathage/swahili-nlp-mini-project/releases/tag/v1.0-recreated-epoch1). Its published asset digest matches the verified local backup. The backup remains unchanged. The smaller FP16 archive passed local checks but its upload failed; it is not a release download. The earlier run remains separate as historical evidence. The private application preview is temporary; no permanent public application has been deployed.
 
 ## References for the implementation
 

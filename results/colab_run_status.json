@@ -1,6 +1,6 @@
 {
-  "status": "model_locally_verified_release_upload_pending",
-  "observed_date": "2026-12-18",
+  "status": "original_model_verified_and_published",
+  "observed_date": "2026-12-19",
   "notebook_url": "https://colab.research.google.com/drive/1mtqahgAO-RpdpgmfQwlX6wwv1WGsUvdT",
   "runtime": "Google Colab free Tesla T4",
   "data_hashes_verified": true,
@@ -21,11 +21,15 @@
   "model_locally_downloaded": true,
   "local_download_test_passed": true,
   "github_ready_files_commit": "5077ee2",
-  "public_model_asset_published": false,
+  "public_model_asset_published": true,
   "public_application_deployed": false,
   "earlier_run": {
     "summary": "results/colab_verified_epoch1.json",
     "weights_lost_after_runtime_reset": true
   },
-  "next_step": "Attach the verified local ZIP to the saved GitHub release draft, then publish the release."
+  "next_step": "Original-model distribution is complete. The locally verified smaller FP16 copy is not published.",
+  "release_url": "https://github.com/davidgathage/swahili-nlp-mini-project/releases/tag/v1.0-recreated-epoch1",
+  "published_asset_sha256": "2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9",
+  "fp16_asset_published": false,
+  "elearning_report_and_presentation_submitted": true
 }

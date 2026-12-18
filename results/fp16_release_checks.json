@@ -1,0 +1,361 @@
+{
+  "status": "passed",
+  "storage_dtype": "float16",
+  "tested_compute_dtype": "float32",
+  "validation_sample_articles": 30,
+  "sample_selection": "First five articles per topic in the fixed validation file",
+  "constructed_examples": 2,
+  "prediction_agreement": 1.0,
+  "max_probability_change": 0.0005249381065368652,
+  "sample_metrics_fp16_storage": {
+    "accuracy": 0.8666666666666667,
+    "macro_f1": 0.8676832426832428,
+    "per_class": [
+      {
+        "label": "kitaifa",
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692307692307693,
+        "support": 5
+      },
+      {
+        "label": "michezo",
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "support": 5
+      },
+      {
+        "label": "burudani",
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "support": 5
+      },
+      {
+        "label": "kimataifa",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "label": "uchumi",
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "support": 5
+      },
+      {
+        "label": "afya",
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "support": 5
+      }
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "label_order": [
+      "kitaifa",
+      "michezo",
+      "burudani",
+      "kimataifa",
+      "uchumi",
+      "afya"
+    ]
+  },
+  "sample_metrics_original": {
+    "accuracy": 0.8666666666666667,
+    "macro_f1": 0.8676832426832428,
+    "per_class": [
+      {
+        "label": "kitaifa",
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692307692307693,
+        "support": 5
+      },
+      {
+        "label": "michezo",
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "support": 5
+      },
+      {
+        "label": "burudani",
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "support": 5
+      },
+      {
+        "label": "kimataifa",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      {
+        "label": "uchumi",
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "support": 5
+      },
+      {
+        "label": "afya",
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "support": 5
+      }
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "label_order": [
+      "kitaifa",
+      "michezo",
+      "burudani",
+      "kimataifa",
+      "uchumi",
+      "afya"
+    ]
+  },
+  "all_tensor_conversion_and_roundtrip_checks_passed": true,
+  "empty_input_rejected": true,
+  "original_backup_sha256": "2be627ada58c5da865c0f344e8092121aac8b8692f692feed85e6988084fd1b9",
+  "model_weights_sha256": "3fa2a3b49aefb63cf2fcac2aba8999ec00abed307787adf3322dd8b7d2838d0a",
+  "limitation": "A compatibility sample, not a full validation/test re-evaluation. Published full-test results describe the original FP32 weights.",
+  "predictions": [
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "michezo",
+      "original_label": "michezo"
+    },
+    {
+      "label": "michezo",
+      "original_label": "michezo"
+    },
+    {
+      "label": "burudani",
+      "original_label": "burudani"
+    },
+    {
+      "label": "michezo",
+      "original_label": "michezo"
+    },
+    {
+      "label": "michezo",
+      "original_label": "michezo"
+    },
+    {
+      "label": "burudani",
+      "original_label": "burudani"
+    },
+    {
+      "label": "burudani",
+      "original_label": "burudani"
+    },
+    {
+      "label": "burudani",
+      "original_label": "burudani"
+    },
+    {
+      "label": "burudani",
+      "original_label": "burudani"
+    },
+    {
+      "label": "burudani",
+      "original_label": "burudani"
+    },
+    {
+      "label": "kimataifa",
+      "original_label": "kimataifa"
+    },
+    {
+      "label": "kimataifa",
+      "original_label": "kimataifa"
+    },
+    {
+      "label": "kimataifa",
+      "original_label": "kimataifa"
+    },
+    {
+      "label": "kimataifa",
+      "original_label": "kimataifa"
+    },
+    {
+      "label": "kimataifa",
+      "original_label": "kimataifa"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "uchumi",
+      "original_label": "uchumi"
+    },
+    {
+      "label": "uchumi",
+      "original_label": "uchumi"
+    },
+    {
+      "label": "uchumi",
+      "original_label": "uchumi"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "afya",
+      "original_label": "afya"
+    },
+    {
+      "label": "afya",
+      "original_label": "afya"
+    },
+    {
+      "label": "kitaifa",
+      "original_label": "kitaifa"
+    },
+    {
+      "label": "afya",
+      "original_label": "afya"
+    },
+    {
+      "label": "afya",
+      "original_label": "afya"
+    },
+    {
+      "label": "michezo",
+      "original_label": "michezo"
+    },
+    {
+      "label": "uchumi",
+      "original_label": "uchumi"
+    }
+  ],
+  "archive": "NLP_Mini_Project_FP16.zip",
+  "archive_bytes": 519692224,
+  "archive_sha256": "15d442d88fe0dd395574569545dc2a0b44c473a69945ed81b002b443be21c541",
+  "original_backup_unchanged": true
+}

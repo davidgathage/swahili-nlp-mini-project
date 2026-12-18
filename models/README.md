@@ -28,3 +28,7 @@ The earlier `afroxlmr_epoch1` weights were lost. Their old hash identifies
 the historical run only. Large weights and intermediate checkpoints are excluded
 from Git to keep the source repository small. Base model: Davlan/afro-xlmr-base
 (MIT licence); dataset: Davis David's Swahili News Classification v0.2 (CC BY 4.0).
+
+## Smaller 16-bit copy
+NLP_Mini_Project_FP16.zip is 519,692,224 bytes. All 32 checked predictions matched the original (30 balanced validation articles and two examples). Maximum probability change: 0.000525. This is a compatibility sample, not a full test re-evaluation; original full-test metrics remain attributed to FP32 weights. CPU inference with default FP32 computation, tensor round-trips and empty-input rejection passed. Original backup is unchanged. Release attachment is pending. See results/fp16_release_checks.json.
+

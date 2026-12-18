@@ -1,0 +1,113 @@
+{
+  "accuracy": 0.9147111913357401,
+  "macro_f1": 0.853723361522713,
+  "per_class": [
+    {
+      "label": "kitaifa",
+      "precision": 0.9114533205004812,
+      "recall": 0.9348469891411648,
+      "f1": 0.9230019493177388,
+      "support": 1013
+    },
+    {
+      "label": "michezo",
+      "precision": 0.9459901800327333,
+      "recall": 0.9714285714285714,
+      "f1": 0.9585406301824212,
+      "support": 595
+    },
+    {
+      "label": "burudani",
+      "precision": 0.8884120171673819,
+      "recall": 0.9495412844036697,
+      "f1": 0.917960088691796,
+      "support": 218
+    },
+    {
+      "label": "kimataifa",
+      "precision": 0.9166666666666666,
+      "recall": 0.8870967741935484,
+      "f1": 0.9016393442622951,
+      "support": 186
+    },
+    {
+      "label": "uchumi",
+      "precision": 0.945054945054945,
+      "recall": 0.6825396825396826,
+      "f1": 0.7926267281105991,
+      "support": 126
+    },
+    {
+      "label": "afya",
+      "precision": 0.7096774193548387,
+      "recall": 0.5641025641025641,
+      "f1": 0.6285714285714286,
+      "support": 78
+    }
+  ],
+  "confusion_matrix": [
+    [
+      947,
+      25,
+      13,
+      9,
+      3,
+      16
+    ],
+    [
+      10,
+      578,
+      6,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      5,
+      207,
+      3,
+      0,
+      2
+    ],
+    [
+      10,
+      3,
+      7,
+      165,
+      1,
+      0
+    ],
+    [
+      39,
+      0,
+      0,
+      1,
+      86,
+      0
+    ],
+    [
+      32,
+      0,
+      0,
+      2,
+      0,
+      44
+    ]
+  ],
+  "label_order": [
+    "kitaifa",
+    "michezo",
+    "burudani",
+    "kimataifa",
+    "uchumi",
+    "afya"
+  ],
+  "split": "validation",
+  "examples": 2216,
+  "diagnostic_only": false,
+  "model_path": "models/afroxlmr_epoch1",
+  "evaluated_at_utc": "2026-12-13T17:16:32.513566+00:00",
+  "data_sha256": "f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66",
+  "model_weights_sha256": "ea561adede98e91e1a583dc6d7e5b8afdc4651c5700bdb492a9f3be533143e22"
+}

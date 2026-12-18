@@ -1,0 +1,25 @@
+{
+  "train_preparation": {
+    "input_rows": 22207,
+    "missing_text_removed": 1,
+    "short_text_removed": 1,
+    "conflicting_texts": 1,
+    "conflicting_rows": 2,
+    "conflict_policy": "drop",
+    "duplicates_removed_after_cleaning": 14,
+    "output_rows": 22189
+  },
+  "test_preparation": {
+    "input_rows": 7338,
+    "missing_text_removed": 0,
+    "short_text_removed": 0,
+    "conflicting_texts": 0,
+    "conflicting_rows": 0,
+    "conflict_policy": "drop",
+    "duplicates_removed_after_cleaning": 2,
+    "output_rows": 7336
+  },
+  "train_test_overlap_removed": 38,
+  "seed": 42,
+  "validation_fraction": 0.1
+}

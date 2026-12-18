@@ -1,0 +1,20 @@
+{
+  "train": {
+    "conflicting_texts": 1,
+    "conflicting_rows": 2,
+    "examples": [
+      {
+        "labels": [
+          "kitaifa",
+          "uchumi"
+        ],
+        "prefix": "SHIRIKA la Taifa la Hifadhi ya Jamii (NSSF), limepanga kutumia vitambulisho vya wajasiriamali, vilivyotolewa na Rais Joh"
+      }
+    ]
+  },
+  "test": {
+    "conflicting_texts": 0,
+    "conflicting_rows": 0,
+    "examples": []
+  }
+}

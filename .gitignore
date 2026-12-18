@@ -4,7 +4,8 @@ __pycache__/
 .venv/
 venv/
 .env
-# Training checkpoints are large; the final model is published to the Hugging Face Hub
+# Keep large model weights and intermediate checkpoints out of Git.
+# Model availability is documented in models/README.md.
 checkpoints/
 outputs/
 models/*/

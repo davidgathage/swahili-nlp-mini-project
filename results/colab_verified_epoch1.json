@@ -1,0 +1,65 @@
+{
+  "manifest": {
+    "completed_at_utc": "2026-12-13T17:14:37.657903+00:00",
+    "diagnostic_only": false,
+    "base_model": "Davlan/afro-xlmr-base",
+    "base_revision": "25f27299c247a6b73a767bd82d12444138b19337",
+    "selection_split": "validation",
+    "test_used_during_training": false,
+    "train_rows": 19935,
+    "validation_rows": 2216,
+    "seed": 42,
+    "max_length": 512,
+    "batch_size": 2,
+    "gradient_accumulation": 8,
+    "epochs_requested": 1.0,
+    "learning_rate": 0.00002,
+    "training_metrics": {"train_runtime": 1071.8585,"train_samples_per_second":18.599,"train_steps_per_second":1.162,"total_flos":4744972831835916.0,"train_loss":0.41312298460909874,"epoch":1.0},
+    "validation_metrics": {"eval_loss":0.2983780801296234,"eval_accuracy":0.9147111913357401,"eval_macro_f1":0.853723361522713,"eval_runtime":24.2139,"eval_samples_per_second":91.518,"eval_steps_per_second":45.759,"epoch":1.0},
+    "train_sha256":"74481ee960c896c1df9838fedcafc6c482f7da92c72dd622f3ff3755bd8043bd",
+    "validation_sha256":"f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66",
+    "python":"3.13.18","torch":"2.14.1+cu130","transformers":"4.57.1","device":"cuda:0"
+  },
+  "validation": {
+    "accuracy":0.9147111913357401,"macro_f1":0.853723361522713,
+    "per_class":[
+      {"label":"kitaifa","precision":0.9114533205004812,"recall":0.9348469891411648,"f1":0.9230019493177388,"support":1013},
+      {"label":"michezo","precision":0.9459901800327333,"recall":0.9714285714285714,"f1":0.9585406301824212,"support":595},
+      {"label":"burudani","precision":0.8884120171673819,"recall":0.9495412844036697,"f1":0.917960088691796,"support":218},
+      {"label":"kimataifa","precision":0.9166666666666666,"recall":0.8870967741935484,"f1":0.9016393442622951,"support":186},
+      {"label":"uchumi","precision":0.945054945054945,"recall":0.6825396825396826,"f1":0.7926267281105991,"support":126},
+      {"label":"afya","precision":0.7096774193548387,"recall":0.5641025641025641,"f1":0.6285714285714286,"support":78}
+    ],
+    "confusion_matrix":[[947,25,13,9,3,16],[10,578,6,0,1,0],[1,5,207,3,0,2],[10,3,7,165,1,0],[39,0,0,1,86,0],[32,0,0,2,0,44]],
+    "label_order":["kitaifa","michezo","burudani","kimataifa","uchumi","afya"],
+    "split":"validation","examples":2216,"diagnostic_only":false,
+    "model_path":"models/afroxlmr_epoch1",
+    "evaluated_at_utc":"2026-12-13T17:16:32.513566+00:00",
+    "data_sha256":"f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66",
+    "model_weights_sha256":"ea561adede98e91e1a583dc6d7e5b8afdc4651c5700bdb492a9f3be533143e22"
+  },
+  "test": {
+    "accuracy":0.9269356597600873,"macro_f1":0.8581836768102109,
+    "per_class":[
+      {"label":"kitaifa","precision":0.9171974522292994,"recall":0.9468021518230724,"f1":0.9317647058823529,"support":3346},
+      {"label":"michezo","precision":0.9559471365638766,"recall":0.9784569138276553,"f1":0.9670710571923743,"support":1996},
+      {"label":"burudani","precision":0.9352112676056338,"recall":0.9445234708392604,"f1":0.9398443029016278,"support":703},
+      {"label":"kimataifa","precision":0.9224555735056543,"recall":0.943801652892562,"f1":0.9330065359477124,"support":605},
+      {"label":"uchumi","precision":0.9501385041551247,"recall":0.734475374732334,"f1":0.8285024154589372,"support":467},
+      {"label":"afya","precision":0.6778523489932886,"recall":0.4611872146118721,"f1":0.5489130434782609,"support":219}
+    ],
+    "confusion_matrix":[[3168,69,19,32,16,42],[23,1953,16,2,2,0],[16,16,664,4,0,3],[23,2,6,571,0,3],[119,3,1,1,343,0],[105,0,4,9,0,101]],
+    "label_order":["kitaifa","michezo","burudani","kimataifa","uchumi","afya"],
+    "split":"test","examples":7336,"diagnostic_only":false,
+    "model_path":"models/afroxlmr_epoch1",
+    "evaluated_at_utc":"2026-12-13T17:21:19.756518+00:00",
+    "data_sha256":"d2629ea837ec46b575e9135fe2a12520825a579cc5fce0b72877e6cfe7229128",
+    "model_weights_sha256":"ea561adede98e91e1a583dc6d7e5b8afdc4651c5700bdb492a9f3be533143e22"
+  },
+  "demo": {
+    "examples":[
+      {"text":"Timu ya Simba imeanza mazoezi kujiandaa na mchezo wa ligi kuu dhidi ya Yanga. Kocha amesema wachezaji wote wako tayari kushindana uwanjani na kupata ushindi katika mechi hiyo.","label_id":1,"label":"michezo","confidence":0.9899203777313232,"probabilities":{"kitaifa":0.006076880730688572,"michezo":0.9899203777313232,"burudani":0.001303985482081771,"kimataifa":0.0010294141247868538,"uchumi":0.0010082757798954844,"afya":0.0006610470009036362}},
+      {"text":"Benki kuu imetangaza hatua za kupunguza mfumuko wa bei na kuimarisha uchumi. Wafanyabiashara wamesema gharama za bidhaa na kiwango cha riba vinaathiri biashara zao nchini.","label_id":4,"label":"uchumi","confidence":0.7635412216186523,"probabilities":{"kitaifa":0.2066134512424469,"michezo":0.009605241939425468,"burudani":0.003099349094554782,"kimataifa":0.01462557166814804,"uchumi":0.7635412216186523,"afya":0.0025152021553367376}}
+    ],"empty_input_rejected":true,"saved_model_reload_passed":true
+  }
+}

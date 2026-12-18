@@ -1,0 +1,113 @@
+{
+  "accuracy": 0.16666666666666666,
+  "macro_f1": 0.047619047619047616,
+  "per_class": [
+    {
+      "label": "kitaifa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    {
+      "label": "michezo",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    {
+      "label": "burudani",
+      "precision": 0.16666666666666666,
+      "recall": 1.0,
+      "f1": 0.2857142857142857,
+      "support": 2
+    },
+    {
+      "label": "kimataifa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    {
+      "label": "uchumi",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    {
+      "label": "afya",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    }
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ]
+  ],
+  "label_order": [
+    "kitaifa",
+    "michezo",
+    "burudani",
+    "kimataifa",
+    "uchumi",
+    "afya"
+  ],
+  "split": "validation",
+  "examples": 12,
+  "diagnostic_only": true,
+  "model_path": "C:\\Users\\Aicha\\Documents\\Codex\\2026-12-09\\thank-you-for-these-notes-i\\swahili-nlp-mini-project\\outputs\\tmpsg53jtv0\\trained",
+  "evaluated_at_utc": "2026-12-13T14:44:13.449316+00:00",
+  "data_sha256": "1cca9972a9ab5fb742ff67b3d7f32cc46689369a90c9e55089f082d3e5581450",
+  "model_weights_sha256": "0b28f1a811f91337571ed234b362b38cfea306be0cf2fd444d42a60ce6ae5e3b"
+}

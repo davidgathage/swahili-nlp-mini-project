@@ -1,0 +1,48 @@
+{
+  "status": "trained_model_archive_lost_after_runtime_reset_download_not_completed",
+  "recovery_runtime_reset_confirmed": true,
+  "runtime_probe_files": [
+    ".config",
+    "sample_data"
+  ],
+  "next_step": "User signs into regular Chrome with the Strathmore account; recreate the model and immediately download and verify it locally.",
+  "upload_checksum_verified": true,
+  "remote_data_audit": "passed_with_documented_correction",
+  "observed_device": "Tesla T4",
+  "observed_versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "scikit_learn": "1.7.2"
+  },
+  "last_observed_training_step": 1246,
+  "total_training_steps": 1246,
+  "recovery_epochs": 1,
+  "original_runtime_expired": true,
+  "original_final_model_recovered": false,
+  "epoch1_trainer_validation_accuracy": 0.9147111913357401,
+  "epoch1_trainer_validation_macro_f1": 0.853723361522713,
+  "notebook_url": "https://colab.research.google.com/drive/1jTF-q0ieLIXvMkr65NAGxGwQ5S5A9Hl5",
+  "runtime": "Google Colab free T4 GPU",
+  "authorized_actions": [
+    "create notebook",
+    "upload reviewed project ZIP",
+    "train using free GPU"
+  ],
+  "upload_sha256": "6c193f9d56fb5a0c51949cf3a6292a0caf80cdeff2d41b7fa197460def1993ae",
+  "upload_bytes": 71098990,
+  "remote_project": "/content/swahili-nlp-mini-project",
+  "expected_download": "/content/NLP_Mini_Project_Trained_Epoch1.zip",
+  "pipeline": [
+    "verify reviewed upload and data hashes",
+    "fine-tune AfroXLMR for one epoch",
+    "evaluate validation",
+    "evaluate final test",
+    "reload model and test constructed examples",
+    "package model and results"
+  ],
+  "final_training_results_available": true,
+  "note": "Runtime storage is temporary. Download and verify the final artifact before considering the model preserved. This file records setup, not successful training.",
+  "model_locally_downloaded": false,
+  "model_weights_sha256": "ea561adede98e91e1a583dc6d7e5b8afdc4651c5700bdb492a9f3be533143e22"
+}

@@ -1,0 +1,49 @@
+{
+  "reviewed_at_utc": "2026-12-13T14:59:15.125955+00:00",
+  "source_commit": "f9a8c10935b73b003ae8be224cf51620bc881e61",
+  "remote_modified": false,
+  "data_audit": "passed_with_documented_correction",
+  "reviewed_split_rows": {
+    "train": 19935,
+    "validation": 2216,
+    "test": 7336
+  },
+  "regression_tests_passed": 6,
+  "offline_training_diagnostic": {
+    "passed": true,
+    "two_optimizer_steps": true,
+    "model": "tiny randomly initialised XLM-RoBERTa encoder, NOT AfroXLMR",
+    "model_save_reload_prediction": true,
+    "validation_evaluation_outputs": true,
+    "diagnostic_final_test_guard": true
+  },
+  "notebooks_02_03": "syntax checked; actual model training/evaluation not executed",
+  "pip_check": "passed",
+  "tested_ml_versions": {
+    "python": "3.12.14",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.1",
+    "scikit-learn": "1.7.2"
+  },
+  "hardware": "CPU only; no CUDA device detected",
+  "full_afroxlmr_training_completed": false,
+  "final_test_evaluation_completed": false,
+  "gradio_demo_launched": false,
+  "remaining": [
+    "Run full AfroXLMR fine-tuning in a GPU runtime",
+    "Evaluate the selected real model on final test data",
+    "Preserve and host the complete fine-tuned model",
+    "Demonstrate the real model",
+    "Write concept paper and presentation"
+  ],
+  "real_colab_run": {
+    "epochs": 1,
+    "validation_accuracy": 0.9147111913357401,
+    "validation_macro_f1": 0.853723361522713,
+    "test_accuracy": 0.9269356597600873,
+    "test_macro_f1": 0.8581836768102109,
+    "saved_model_reload_passed": true,
+    "empty_input_rejected": true,
+    "model_archive_download_pending": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "text": "Timu ya Simba imeanza mazoezi kujiandaa na mchezo wa ligi kuu dhidi ya Yanga. Kocha amesema wachezaji wote wako tayari kushindana uwanjani na kupata ushindi katika mechi hiyo.",
+      "label_id": 1,
+      "label": "michezo",
+      "confidence": 0.9899203777313232,
+      "probabilities": {
+        "kitaifa": 0.006076880730688572,
+        "michezo": 0.9899203777313232,
+        "burudani": 0.001303985482081771,
+        "kimataifa": 0.0010294141247868538,
+        "uchumi": 0.0010082757798954844,
+        "afya": 0.0006610470009036362
+      }
+    },
+    {
+      "text": "Benki kuu imetangaza hatua za kupunguza mfumuko wa bei na kuimarisha uchumi. Wafanyabiashara wamesema gharama za bidhaa na kiwango cha riba vinaathiri biashara zao nchini.",
+      "label_id": 4,
+      "label": "uchumi",
+      "confidence": 0.7635412216186523,
+      "probabilities": {
+        "kitaifa": 0.2066134512424469,
+        "michezo": 0.009605241939425468,
+        "burudani": 0.003099349094554782,
+        "kimataifa": 0.01462557166814804,
+        "uchumi": 0.7635412216186523,
+        "afya": 0.0025152021553367376
+      }
+    }
+  ],
+  "empty_input_rejected": true,
+  "saved_model_reload_passed": true
+}

@@ -1,0 +1,38 @@
+NLP MINI PROJECT - CODE DATA REPORT AND MEASURED RESULTS
+
+Local reviewed changes. Nothing has been pushed to GitHub or submitted.
+Group: Aicha Mbongo (134141) and David Irungu (223405).
+
+One full-data epoch of AfroXLMR training completed on a free Colab Tesla T4.
+Validation: 91.47% accuracy; 0.8537 macro-F1 (2,216 articles).
+Final test: 92.69% accuracy; 0.8582 macro-F1 (7,336 articles).
+The saved model was reloaded and two constructed examples were classified.
+
+ACTUAL MODEL WEIGHTS ARE NOT IN THIS SOURCE BUNDLE.
+The earlier weights and archive were lost when Colab reset. The recorded
+measurements describe that completed experiment. Recreate and evaluate a new
+model before claiming that it has the same performance.
+
+1. Read README.md and REVIEW_STATUS.md.
+2. Recreate the model using the recorded data and training configuration.
+3. Immediately preserve the model, tokenizer, manifest and new evaluations.
+4. Verify the downloaded files. The old model hash records provenance only.
+5. Install requirements.txt in a Python environment.
+6. Run: python app.py --model models/afroxlmr_epoch1
+
+Training notebook:
+https://colab.research.google.com/drive/1jTF-q0ieLIXvMkr65NAGxGwQ5S5A9Hl5
+
+The Gradio browser interface still needs verification with the actual weights.
+The remote GitHub repository does not yet contain these changes. Complete
+online file distribution and the demonstration before submission.
+
+Original raw data and data/processed are preserved. The reviewed splits exclude
+both copies of one article with conflicting labels: 19,935 training articles,
+2,216 validation articles and 7,336 test articles.
+
+The concept paper is in documentation/. Measured metric summaries,
+confusion matrices and examples are in results/. Diagnostic smoke outputs are
+clearly separate and must not be presented as AfroXLMR performance.
+
+The virtual environment, .git history and temporary files are excluded.

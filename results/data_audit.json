@@ -1,0 +1,136 @@
+{
+  "train_preparation": {
+    "input_rows": 22207,
+    "missing_text_removed": 1,
+    "short_text_removed": 1,
+    "conflicting_texts": 1,
+    "conflicting_rows": 2,
+    "conflict_policy": "first",
+    "duplicates_removed_after_cleaning": 15,
+    "output_rows": 22190
+  },
+  "test_preparation": {
+    "input_rows": 7338,
+    "missing_text_removed": 0,
+    "short_text_removed": 0,
+    "conflicting_texts": 0,
+    "conflicting_rows": 0,
+    "conflict_policy": "first",
+    "duplicates_removed_after_cleaning": 2,
+    "output_rows": 7336
+  },
+  "train_test_overlap_removed": 38,
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "splits": {
+    "train": {
+      "rows": 19936,
+      "label_counts": {
+        "kitaifa": 9119,
+        "burudani": 1964,
+        "michezo": 5351,
+        "uchumi": 1131,
+        "kimataifa": 1671,
+        "afya": 700
+      },
+      "sha256": "3a6eb1111bcb33bb93a4a34a4de2775855c10558798d8f8248fe359155888cfc",
+      "reproduced_exact_order_and_values": true
+    },
+    "validation": {
+      "rows": 2216,
+      "label_counts": {
+        "kitaifa": 1013,
+        "afya": 78,
+        "michezo": 595,
+        "kimataifa": 186,
+        "uchumi": 126,
+        "burudani": 218
+      },
+      "sha256": "3c2508d5be11c3a81d37a76f9802686dc02be625e75c4a76a59ea134cbb3e60f",
+      "reproduced_exact_order_and_values": true
+    },
+    "test": {
+      "rows": 7336,
+      "label_counts": {
+        "kitaifa": 3346,
+        "michezo": 1996,
+        "burudani": 703,
+        "uchumi": 467,
+        "kimataifa": 605,
+        "afya": 219
+      },
+      "sha256": "d2629ea837ec46b575e9135fe2a12520825a579cc5fce0b72877e6cfe7229128",
+      "reproduced_exact_order_and_values": true
+    }
+  },
+  "exact_text_cross_split_overlap": 0,
+  "limitations": [
+    "Exact cleaned-text overlap only; near duplicates were not assessed.",
+    "No tokenizer or neural model is run by this audit."
+  ],
+  "original_quality_finding": "One cleaned article has conflicting raw labels; the legacy pipeline retained its first label.",
+  "reviewed_preparation": {
+    "train_preparation": {
+      "input_rows": 22207,
+      "missing_text_removed": 1,
+      "short_text_removed": 1,
+      "conflicting_texts": 1,
+      "conflicting_rows": 2,
+      "conflict_policy": "drop",
+      "duplicates_removed_after_cleaning": 14,
+      "output_rows": 22189
+    },
+    "test_preparation": {
+      "input_rows": 7338,
+      "missing_text_removed": 0,
+      "short_text_removed": 0,
+      "conflicting_texts": 0,
+      "conflicting_rows": 0,
+      "conflict_policy": "drop",
+      "duplicates_removed_after_cleaning": 2,
+      "output_rows": 7336
+    },
+    "train_test_overlap_removed": 38,
+    "seed": 42,
+    "validation_fraction": 0.1
+  },
+  "reviewed_splits": {
+    "train": {
+      "rows": 19935,
+      "label_counts": {
+        "michezo": 5351,
+        "kitaifa": 9119,
+        "burudani": 1964,
+        "uchumi": 1130,
+        "kimataifa": 1671,
+        "afya": 700
+      },
+      "sha256": "74481ee960c896c1df9838fedcafc6c482f7da92c72dd622f3ff3755bd8043bd"
+    },
+    "validation": {
+      "rows": 2216,
+      "label_counts": {
+        "kitaifa": 1013,
+        "afya": 78,
+        "michezo": 595,
+        "kimataifa": 186,
+        "uchumi": 126,
+        "burudani": 218
+      },
+      "sha256": "f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66"
+    },
+    "test": {
+      "rows": 7336,
+      "label_counts": {
+        "kitaifa": 3346,
+        "michezo": 1996,
+        "burudani": 703,
+        "uchumi": 467,
+        "kimataifa": 605,
+        "afya": 219
+      },
+      "sha256": "d2629ea837ec46b575e9135fe2a12520825a579cc5fce0b72877e6cfe7229128"
+    }
+  },
+  "status": "passed_with_documented_correction"
+}

@@ -1,0 +1,39 @@
+{
+  "completed_at_utc": "2026-12-13T17:14:37.657903+00:00",
+  "diagnostic_only": false,
+  "base_model": "Davlan/afro-xlmr-base",
+  "base_revision": "25f27299c247a6b73a767bd82d12444138b19337",
+  "selection_split": "validation",
+  "test_used_during_training": false,
+  "train_rows": 19935,
+  "validation_rows": 2216,
+  "seed": 42,
+  "max_length": 512,
+  "batch_size": 2,
+  "gradient_accumulation": 8,
+  "epochs_requested": 1.0,
+  "learning_rate": 2e-05,
+  "training_metrics": {
+    "train_runtime": 1071.8585,
+    "train_samples_per_second": 18.599,
+    "train_steps_per_second": 1.162,
+    "total_flos": 4744972831835916.0,
+    "train_loss": 0.41312298460909874,
+    "epoch": 1.0
+  },
+  "validation_metrics": {
+    "eval_loss": 0.2983780801296234,
+    "eval_accuracy": 0.9147111913357401,
+    "eval_macro_f1": 0.853723361522713,
+    "eval_runtime": 24.2139,
+    "eval_samples_per_second": 91.518,
+    "eval_steps_per_second": 45.759,
+    "epoch": 1.0
+  },
+  "train_sha256": "74481ee960c896c1df9838fedcafc6c482f7da92c72dd622f3ff3755bd8043bd",
+  "validation_sha256": "f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.1",
+  "device": "cuda:0"
+}

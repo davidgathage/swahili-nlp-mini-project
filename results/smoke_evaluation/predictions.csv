@@ -1,0 +1,13 @@
+row,true_label,predicted_label,confidence,correct
+0,kitaifa,burudani,0.16706180572509766,False
+1,kitaifa,burudani,0.16706180572509766,False
+2,michezo,burudani,0.16706180572509766,False
+3,michezo,burudani,0.16706180572509766,False
+4,burudani,burudani,0.16706180572509766,True
+5,burudani,burudani,0.16706180572509766,True
+6,kimataifa,burudani,0.16706180572509766,False
+7,kimataifa,burudani,0.16706180572509766,False
+8,uchumi,burudani,0.16706180572509766,False
+9,uchumi,burudani,0.16706180572509766,False
+10,afya,burudani,0.16706180572509766,False
+11,afya,burudani,0.16706180572509766,False

@@ -1,0 +1,7 @@
+label,precision,recall,f1,support
+kitaifa,0.0,0.0,0.0,2
+michezo,0.0,0.0,0.0,2
+burudani,0.16666666666666666,1.0,0.2857142857142857,2
+kimataifa,0.0,0.0,0.0,2
+uchumi,0.0,0.0,0.0,2
+afya,0.0,0.0,0.0,2

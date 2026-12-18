@@ -1,0 +1,111 @@
+{
+  "accuracy": 0.45712996389891697,
+  "macro_f1": 0.10457313925880046,
+  "per_class": [
+    {
+      "label": "kitaifa",
+      "precision": 0.45712996389891697,
+      "recall": 1.0,
+      "f1": 0.6274388355528028,
+      "support": 1013
+    },
+    {
+      "label": "michezo",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 595
+    },
+    {
+      "label": "burudani",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 218
+    },
+    {
+      "label": "kimataifa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 186
+    },
+    {
+      "label": "uchumi",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 126
+    },
+    {
+      "label": "afya",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 78
+    }
+  ],
+  "confusion_matrix": [
+    [
+      1013,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      595,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      218,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      186,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      126,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      78,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "label_order": [
+    "kitaifa",
+    "michezo",
+    "burudani",
+    "kimataifa",
+    "uchumi",
+    "afya"
+  ],
+  "split": "validation",
+  "baseline": "training-set majority class",
+  "majority_id": 0,
+  "is_fine_tuned_model": false,
+  "validation_sha256": "f56ea26c4df214eef98a6a9dbfeeda31db35e79e9883a5485dfec9c0b0e74e66"
+}
